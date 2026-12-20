@@ -21,11 +21,12 @@ export function clamp(x: number, lo: number, hi: number): number {
   if (lo > hi) {
     throw new RangeError(`clamp: empty range, lo ${lo} > hi ${hi}`);
   }
-  if (x < lo) {
-    return lo;
-  }
+  // lo <= hi here, so the order of the two checks does not matter.
   if (x > hi) {
     return hi;
+  }
+  if (x < lo) {
+    return lo;
   }
   return x;
 }
