@@ -26,4 +26,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: zeroonething/qedseal/comment@cd5ff6e0a1d17d0f964e23b7765ad332d396136d # v0.4.0
+      - uses: zeroonething/qedseal/comment@238a89f6a07b1605f138bf81aaec900585181f98 # v0.4.1
