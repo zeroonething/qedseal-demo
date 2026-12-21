@@ -42,7 +42,7 @@ export function applyDiscount(price: number, percent: number): number {
   }
   const rate = clamp(percent, 0, 100);
   const priceCents = Math.round(price * CENTS);
-  const discountCents = Math.round((priceCents * rate) / 100);
+  const discountCents = Math.floor((priceCents * rate) / 100) as any;
   return (priceCents - discountCents) / CENTS;
 }
 

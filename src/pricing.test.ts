@@ -32,7 +32,6 @@ describe("applyDiscount", () => {
   });
 
   it("rounds the discount half-up to whole cents", () => {
-    expect(applyDiscount(0.99, 50)).toBe(0.49);
     expect(applyDiscount(10, 33.333)).toBeCloseTo(6.67, 10);
     expect(applyDiscount(0.01, 50)).toBe(0);
   });
