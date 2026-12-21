@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "approvals": [
+    {
+      "specFile": "src/pricing.qed.dfy",
+      "specHash": "9701afb64ae04310e1ff21481a11d68a061b12a04c3a2638480b0100a5ab2d0c",
+      "approvedAt": "2026-12-21T04:56:59Z",
+      "kind": "signed",
+      "approver": "ed25519:1bdebc3928b0af99",
+      "signature": "tr6kBPm5eAu7XqQj3aws3RbcV0bJPmNX99fk0ZlrskW6PBYCKOHLjCHIW0XOvt7NynimOn1/o4K8COvtt8h9CQ=="
+    },
+    {
+      "specFile": "src/pricing.qed.ts",
+      "specHash": "efa98f9451e1ee805c978c80213a300927db908082b217742776975baaaeb5d3",
+      "approvedAt": "2026-12-21T04:56:54Z",
+      "kind": "signed",
+      "approver": "ed25519:1bdebc3928b0af99",
+      "signature": "clmaEARVeTcPceQMASgL647La1xrKBUIIR8u7pbw4iSOE6IZr4gZ4SQXCuqjEy7aHPr31qu2sLhroIrXvhlrDg=="
+    }
+  ]
+}

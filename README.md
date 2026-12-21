@@ -19,10 +19,20 @@ The check is required on `main`, so a pull request that weakens evidence cannot 
 - [`qedseal.config.json`](qedseal.config.json): written by `qedseal init --github`, which trusts
   receipts signed by [`.github/workflows/qedseal.yml`](.github/workflows/qedseal.yml).
 - [`.github/workflows/qedseal.yml`](.github/workflows/qedseal.yml): checkout with full history,
-  `npm ci`, then the action pinned to the commit of `v0.2.0` (this account requires actions pinned to a full commit SHA; elsewhere `uses: zeroonething/qedseal@v0` works).
+  `npm ci`, then the action pinned to the commit of `v0.5.0` (this account requires actions pinned to a full commit SHA; elsewhere `uses: zeroonething/qedseal@v0` works).
 
-The specs here are not approved by a human, so claims carry spec label `S1` (agent-written).
-In a real project a person runs `qedseal spec approve` in a terminal, and the claims become `S3`.
+The maintainer approves the spec and the Dafny model with `qedseal spec approve` in a terminal,
+signed with the approval key `qedseal.config.json` trusts, so claims carry spec label `S3`. An
+agent's draft, or a spec edited after approval, reads `S1`.
+
+## T5 for clamp
+
+`clamp` also has a Dafny model, [`src/pricing.qed.dfy`](src/pricing.qed.dfy), and the spec opts it in
+to T5 with `t5: { clamp: ... }`. The action installs Dafny, Dafny proves the model meets its
+contract, and QEDseal checks `clamp` returns the same results as the proven model on the
+generated arguments. With the spec and the model approved by a human, the claim reads `T5/S3`.
+The proof covers the model, and the differential test is what ties it to the shipped code. See
+[T5 with Dafny](https://github.com/zeroonething/qedseal/blob/main/docs/dafny.md).
 
 ## Re-check a receipt
 
