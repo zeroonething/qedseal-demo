@@ -21,14 +21,8 @@ export function clamp(x: number, lo: number, hi: number): number {
   if (lo > hi) {
     throw new RangeError(`clamp: empty range, lo ${lo} > hi ${hi}`);
   }
-  // lo <= hi here, so the order of the two checks does not matter.
-  if (x > hi) {
-    return hi;
-  }
-  if (x < lo) {
-    return lo;
-  }
-  return x;
+  // lo <= hi here, so this is lo below the range, hi above it, and x inside.
+  return Math.min(Math.max(x, lo), hi);
 }
 
 /**
