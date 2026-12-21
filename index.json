@@ -1,7 +1,23 @@
 {
   "schema": "https://qedseal.dev/receipt-index/v0",
-  "updatedAt": "2026-12-20T19:54:46Z",
+  "updatedAt": "2026-12-21T05:02:14Z",
   "receipts": [
+    {
+      "commit": "b99708a4b02090bb60b0fd6e4e58db8fdc8c3bee",
+      "path": "receipts/b99708a4b02090bb60b0fd6e4e58db8fdc8c3bee.json",
+      "createdAt": "2026-12-21T05:02:12Z",
+      "verdict": "refused",
+      "adapter": "typescript",
+      "qedsealVersion": "0.4.1",
+      "weakenings": 1,
+      "claims": [],
+      "signer": {
+        "kind": "sigstore",
+        "keyid": "sigstore:0e14410d8aa47fbd",
+        "identity": "https://github.com/zeroonething/qedseal-demo/.github/workflows/qedseal.yml@refs/heads/main",
+        "issuer": "https://token.actions.githubusercontent.com"
+      }
+    },
     {
       "commit": "9b46bf933f5d5d2b236ceeb9c8bb63b33826af46",
       "path": "receipts/9b46bf933f5d5d2b236ceeb9c8bb63b33826af46.json",
