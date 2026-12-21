@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@qedseal/typescript": "0.1.0",
+    "@qedseal/typescript": "0.5.0",
     "@types/node": "^22.20.8",
     "eslint": "^10.17.0",
     "fast-check": "^4.11.0",
